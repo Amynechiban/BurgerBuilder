@@ -2,72 +2,100 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Burger Builder</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="stylesheet" href="style.css">
-  <link rel="shortcut icon" href="assets/logo.png" type="image/x-icon">
-
 </head>
 <body>
 
 <header>
-  <div class="logo">
-    <img src="assets/logo.png" alt="Burger Builder">
-  </div>
+  <a class="logo" href="index.html">
+    <img src="assets/logo.png" alt="Ahmed's Burgers" width="880" height="290">
+  </a>
   <nav>
     <a href="index.html">Home</a>
-    <a href="order.html">Order</a>
+    <a href="#builder">Order</a>
   </nav>
 </header>
+
 <main>
   <section id="builder">
     <h1>Build your burger</h1>
 
     <form id="burger-form">
       <fieldset>
+        <legend>Select your bread</legend>
+        <div class="option">
+          <input type="radio" name="bread" id="classic" value="5" checked>
+          <label for="classic">Classic (5 MAD)</label>
+        </div>
+        <div class="option">
+          <input type="radio" name="bread" id="sesame" value="7">
+          <label for="sesame">Sesame (7 MAD)</label>
+        </div>
+      </fieldset>
 
-      <legend>Select your bread</legend>
-      <input type="radio" name="bread" id="classic" value="5" checked>
-      <label for="classic">Classic</label>
-      <input type="radio" name="bread" id="sesame" value="7" >
-      <label for="sesame">Sesame (+7 MAD)</label>
-    </fieldset>
       <fieldset>
-      <legend>Select your meat type</legend>
-      <input type="radio" name="meat" id="beef" value="20" checked>
-      <label for="beef">Beef</label>
-      <input type="radio" name="meat" id="chicken" value="20">
-      <label for="chicken">Chicken</label>
+        <legend>Select your meat type</legend>
+        <div class="option">
+          <input type="radio" name="meat" id="beef" value="20" checked>
+          <label for="beef">Beef (20 MAD)</label>
+        </div>
+        <div class="option">
+          <input type="radio" name="meat" id="chicken" value="20">
+          <label for="chicken">Chicken (20 MAD)</label>
+        </div>
       </fieldset>
+
       <fieldset>
-      <legend>Select your Extras</legend>
-      <input type="checkbox" name="extras" id="cheese" value="5">
-      <label for="cheese">Cheese (+5 MAD)</label>
-      <input type="checkbox" name="extras" id="lettuce" value="5">
-      <label for="lettuce">Lettuce (+5 MAD)</label>
-      <input type="checkbox" name="extras" id="tomato" value="5">
-      <label for="tomato">Tomato (+5 MAD)</label>
-      <input type="checkbox" name="extras" id="onion" value="5">
-      <label for="onion">Onion (+5 MAD)</label>
-      <input type="checkbox" name="extras" id="magical-sauce" value="7">
-      <label for="magical-sauce">Magical Sauce (+7 MAD)</label>
-      <input type="checkbox" name="extras" id="mustard" value="2">
-      <label for="mustard">Mustard (+2 MAD)</label>
-      <input type="checkbox" name="extras" id="ketchup" value="2">
-      <label for="ketchup">Ketchup (+2 MAD)</label>
-      <input type="checkbox" name="extras" id="mayonnaise" value="2">
-      <label for="mayonnaise">Mayonnaise (+2 MAD)</label>
+        <legend>Select your extras</legend>
+        <div class="option">
+          <input type="checkbox" name="extras" id="cheese" value="5">
+          <label for="cheese">Cheese (+5 MAD)</label>
+        </div>
+        <div class="option">
+          <input type="checkbox" name="extras" id="lettuce" value="5">
+          <label for="lettuce">Lettuce (+5 MAD)</label>
+        </div>
+        <div class="option">
+          <input type="checkbox" name="extras" id="tomato" value="5">
+          <label for="tomato">Tomato (+5 MAD)</label>
+        </div>
+        <div class="option">
+          <input type="checkbox" name="extras" id="onion" value="5">
+          <label for="onion">Onion (+5 MAD)</label>
+        </div>
+        <div class="option">
+          <input type="checkbox" name="extras" id="magical-sauce" value="7">
+          <label for="magical-sauce">Magical Sauce (+7 MAD)</label>
+        </div>
+        <div class="option">
+          <input type="checkbox" name="extras" id="mustard" value="2">
+          <label for="mustard">Mustard (+2 MAD)</label>
+        </div>
+        <div class="option">
+          <input type="checkbox" name="extras" id="ketchup" value="2">
+          <label for="ketchup">Ketchup (+2 MAD)</label>
+        </div>
       </fieldset>
-      <label for="quantity">Quantity</label>
-      <input type="number" id="quantity" name="quantity" value="1" min="1">
-      <button type="submit" id="btn">Build your burger</button>
+
+      <div class="actions">
+        <label for="quantity">Quantity</label>
+        <input type="number" id="quantity" name="quantity" value="1" min="1" required>
+        <button type="submit" id="btn">Build your burger</button>
+      </div>
     </form>
   </section>
+
   <section id="preview">
     <h2>Your burger</h2>
 
     <div id="burger">
       <div class="layer bun-top classic"></div>
       <div class="layer bun-top sesame hidden"></div>
+      <div class="layer mustard hidden"></div>
+      <div class="layer ketchup hidden"></div>
       <div class="layer magical-sauce hidden"></div>
       <div class="layer lettuce hidden"></div>
       <div class="layer tomato hidden"></div>
@@ -75,19 +103,17 @@
       <div class="layer cheese hidden"></div>
       <div class="layer chicken hidden"></div>
       <div class="layer beef hidden"></div>
-      <div class="layer magical-sauce hidden"></div>
       <div class="layer bun-bottom"></div>
-
     </div>
 
-    <p>Total: <span id="total">0</span> MAD</p>
+    <p class="total">Total: <strong><span id="total">0</span> MAD</strong></p>
   </section>
-
 </main>
 
 <footer>
   <p>© 2026 Ahmed's Burgers</p>
 </footer>
+
 <script src="script.js"></script>
 </body>
 </html>
