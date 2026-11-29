@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Burger Builder</title>
+  <title>Sandwich Maker</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -11,7 +11,7 @@
 
 <header>
   <a class="logo" href="index.html">
-    <img src="assets/logo.png" alt="Ahmed's Burgers" width="880" height="290">
+    <img src="assets/logo.png" alt="Ahmed's Sandwiches" width="880" height="290">
   </a>
   <nav>
     <a href="index.html">Home</a>
@@ -21,9 +21,9 @@
 
 <main>
   <section id="builder">
-    <h1>Build your burger</h1>
+    <h1>Build your sandwich</h1>
 
-    <form id="burger-form">
+    <form id="sandwich-form">
       <fieldset>
         <legend>Select your bread</legend>
         <div class="option">
@@ -83,35 +83,37 @@
       <div class="actions">
         <label for="quantity">Quantity</label>
         <input type="number" id="quantity" name="quantity" value="1" min="1" required>
-        <button type="submit" id="btn">Build your burger</button>
+        <button type="submit" id="btn">Build your sandwich</button>
       </div>
     </form>
   </section>
 
   <section id="preview">
-    <h2>Your burger</h2>
+    <h2>Your sandwich</h2>
 
-    <div id="burger">
-      <div class="layer bun-top classic"></div>
-      <div class="layer bun-top sesame hidden"></div>
-      <div class="layer mustard hidden"></div>
-      <div class="layer ketchup hidden"></div>
-      <div class="layer magical-sauce hidden"></div>
-      <div class="layer lettuce hidden"></div>
-      <div class="layer tomato hidden"></div>
-      <div class="layer onion hidden"></div>
-      <div class="layer cheese hidden"></div>
-      <div class="layer chicken hidden"></div>
+    <!-- Layers are listed from bottom to top -->
+    <div id="sandwich">
+      <div class="layer bread-bottom"></div>
       <div class="layer beef hidden"></div>
-      <div class="layer bun-bottom"></div>
+      <div class="layer chicken hidden"></div>
+      <div class="layer cheese hidden"></div>
+      <div class="layer onion hidden"></div>
+      <div class="layer tomato hidden"></div>
+      <div class="layer lettuce hidden"></div>
+      <div class="layer magical-sauce hidden"></div>
+      <div class="layer ketchup hidden"></div>
+      <div class="layer mustard hidden"></div>
+      <div class="layer sesame hidden"></div>
+      <div class="layer classic"></div>
     </div>
 
     <p class="total">Total: <strong><span id="total">0</span> MAD</strong></p>
+    <button type="button" id="style-btn">Switch to CSS preview</button>
   </section>
 </main>
 
 <footer>
-  <p>© 2026 Ahmed's Burgers</p>
+  <p>© 2026 Ahmed's Sandwiches</p>
 </footer>
 
 <script src="script.js"></script>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 118">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3bd66"/><stop offset="0.35" stop-color="#dc9238"/><stop offset="0.8" stop-color="#b96a1e"/><stop offset="1" stop-color="#9a5214"/></linearGradient>
+  </defs>
+  <path d="M8 96C8 34 88 6 220 6S432 34 432 96Q432 112 414 114H26Q8 112 8 96Z" fill="url(#g)" stroke="#7d420f" stroke-width="3"/>
+  <path d="M18 102Q120 96 220 100T422 102Q426 113 412 115H28Q14 113 18 102Z" fill="#fbe3b4"/>
+  <path d="M60 48C100 24 160 16 240 17" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="183" cy="29" rx="6.5" ry="3.6" transform="rotate(-32 183 29)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="144" cy="85" rx="6.5" ry="3.6" transform="rotate(-33 144 85)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="120" cy="54" rx="6.5" ry="3.6" transform="rotate(-5 120 54)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="321" cy="74" rx="6.5" ry="3.6" transform="rotate(-7 321 74)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="117" cy="81" rx="6.5" ry="3.6" transform="rotate(-7 117 81)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="152" cy="61" rx="6.5" ry="3.6" transform="rotate(7 152 61)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="71" cy="59" rx="6.5" ry="3.6" transform="rotate(9 71 59)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="222" cy="30" rx="6.5" ry="3.6" transform="rotate(20 222 30)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="124" cy="36" rx="6.5" ry="3.6" transform="rotate(-35 124 36)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="273" cy="66" rx="6.5" ry="3.6" transform="rotate(-22 273 66)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="268" cy="37" rx="6.5" ry="3.6" transform="rotate(5 268 37)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="197" cy="58" rx="6.5" ry="3.6" transform="rotate(31 197 58)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="70" cy="84" rx="6.5" ry="3.6" transform="rotate(-4 70 84)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="388" cy="71" rx="6.5" ry="3.6" transform="rotate(12 388 71)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="350" cy="77" rx="6.5" ry="3.6" transform="rotate(-31 350 77)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="177" cy="83" rx="6.5" ry="3.6" transform="rotate(2 177 83)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="246" cy="48" rx="6.5" ry="3.6" transform="rotate(-14 246 48)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="231" cy="71" rx="6.5" ry="3.6" transform="rotate(12 231 71)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="318" cy="46" rx="6.5" ry="3.6" transform="rotate(-7 318 46)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="374" cy="56" rx="6.5" ry="3.6" transform="rotate(32 374 56)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="41" cy="81" rx="6.5" ry="3.6" transform="rotate(-39 41 81)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="348" cy="45" rx="6.5" ry="3.6" transform="rotate(-31 348 45)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="208" cy="80" rx="6.5" ry="3.6" transform="rotate(-1 208 80)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="255" cy="85" rx="6.5" ry="3.6" transform="rotate(3 255 85)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="92" cy="73" rx="6.5" ry="3.6" transform="rotate(-18 92 73)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="94" cy="46" rx="6.5" ry="3.6" transform="rotate(-24 94 46)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="175" cy="50" rx="6.5" ry="3.6" transform="rotate(5 175 50)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="290" cy="78" rx="6.5" ry="3.6" transform="rotate(28 290 78)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="300" cy="61" rx="6.5" ry="3.6" transform="rotate(-12 300 61)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="158" cy="36" rx="6.5" ry="3.6" transform="rotate(11 158 36)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="295" cy="31" rx="6.5" ry="3.6" transform="rotate(22 295 31)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="202" cy="40" rx="6.5" ry="3.6" transform="rotate(-31 202 40)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="221" cy="51" rx="6.5" ry="3.6" transform="rotate(18 221 51)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+  <ellipse cx="247" cy="25" rx="6.5" ry="3.6" transform="rotate(36 247 25)" fill="#fff1cf" stroke="#b5772c" stroke-width="1.2"/>
+</svg>

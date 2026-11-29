@@ -102,7 +102,7 @@ main {
     top: 20px;
     padding: 24px;
     text-align: center;
-    background-color: white;
+    background: radial-gradient(circle at 50% 45%, #ffe9c7 0%, white 75%);
     border: 1px solid var(--border);
     border-radius: 16px;
     box-shadow: var(--shadow);
@@ -204,104 +204,240 @@ legend {
     color: var(--orange-dark);
 }
 
-/* Burger layers */
-#burger {
+#style-btn {
+    margin-top: 16px;
+    padding: 8px 16px;
+    font-size: 16px;
+    color: var(--orange-dark);
+    background-color: white;
+    border: 1px solid var(--orange-dark);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+#style-btn:hover {
+    color: white;
+    background-color: var(--orange-dark);
+}
+
+/* Sandwich layers: each one overlaps the layer below it */
+#sandwich {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-start;
+    position: relative;
+    z-index: 0;
     max-width: 440px;
-    margin: 24px auto;
+    margin: 24px auto 32px;
+}
+
+/* Shadow under the sandwich */
+#sandwich::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: 4%;
+    right: 4%;
+    bottom: -10px;
+    height: 24px;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, rgba(59, 35, 20, 0.45), transparent);
 }
 
 .layer {
-    height: 25px;
-    margin: 3px 0;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    flex: none;
+    position: relative;
+    width: 100%;
+    background: center / 100% 100% no-repeat;
+    filter: drop-shadow(0 3px 2px rgba(59, 35, 20, 0.25));
 }
 
-.bun-top,
-.bun-bottom {
+.classic,
+.sesame {
+    aspect-ratio: 440 / 118;
+    margin-bottom: -1.5%;
+}
+
+.classic {
+    background-image: url("assets/layers/bread-classic.svg");
+}
+
+.sesame {
+    background-image: url("assets/layers/bread-sesame.svg");
+}
+
+.mustard,
+.ketchup,
+.magical-sauce {
+    aspect-ratio: 440 / 36;
+    margin-bottom: -5.5%;
+}
+
+.mustard {
+    background-image: url("assets/layers/mustard.svg");
+}
+
+.ketchup {
+    background-image: url("assets/layers/ketchup.svg");
+}
+
+.magical-sauce {
+    background-image: url("assets/layers/magical-sauce.svg");
+}
+
+.lettuce {
+    aspect-ratio: 440 / 46;
+    margin-bottom: -5.5%;
+    background-image: url("assets/layers/lettuce.svg");
+}
+
+.tomato {
+    aspect-ratio: 440 / 32;
+    margin-bottom: -1.5%;
+    background-image: url("assets/layers/tomato.svg");
+}
+
+.onion {
+    aspect-ratio: 440 / 26;
+    margin-bottom: -2%;
+    background-image: url("assets/layers/onion.svg");
+}
+
+.cheese {
+    aspect-ratio: 440 / 46;
+    margin-bottom: -7.5%;
+    background-image: url("assets/layers/cheese.svg");
+}
+
+.beef,
+.chicken {
+    aspect-ratio: 440 / 52;
+    margin-bottom: -3.5%;
+}
+
+.beef {
+    background-image: url("assets/layers/beef.svg");
+}
+
+.chicken {
+    background-image: url("assets/layers/chicken.svg");
+}
+
+.bread-bottom {
+    aspect-ratio: 440 / 64;
+    background-image: url("assets/layers/bread-bottom.svg");
+}
+
+/* CSS preview: plain CSS shapes, toggled by the button */
+#preview.css-style {
+    background: white;
+}
+
+.css-style #sandwich {
+    margin-bottom: 24px;
+}
+
+.css-style #sandwich::before {
+    display: none;
+}
+
+.css-style .layer {
+    aspect-ratio: auto;
+    margin-bottom: 3px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    filter: none;
+}
+
+.css-style .classic,
+.css-style .sesame,
+.css-style .bread-bottom {
     background: linear-gradient(180deg, #e5ab55 0%, #d4943a 60%, #b97a28 100%);
 }
 
-.bun-top {
+.css-style .classic,
+.css-style .sesame {
     height: 80px;
     border-radius: 120px 120px 10px 10px;
 }
 
-.bun-top.sesame {
+.css-style .sesame {
     background:
         radial-gradient(#fff3c4 2px, transparent 3px) 0 0 / 18px 14px,
         linear-gradient(180deg, #e5ab55 0%, #d4943a 60%, #b97a28 100%);
 }
 
-.bun-bottom {
+.css-style .bread-bottom {
     height: 45px;
+    margin-bottom: 0;
     border-radius: 6px 6px 30px 30px;
 }
 
-.beef,
-.chicken {
+.css-style .beef,
+.css-style .chicken {
     height: 34px;
     border-radius: 12px;
 }
 
-.beef {
+.css-style .beef {
     background: linear-gradient(180deg, #7d5454 0%, #6a4646 50%, #4d3030 100%);
 }
 
-.chicken {
+.css-style .chicken {
     background: linear-gradient(180deg, #cf7f3c 0%, #b56527 50%, #8f4c18 100%);
 }
 
-.lettuce,
-.onion,
-.tomato {
+.css-style .lettuce,
+.css-style .onion,
+.css-style .tomato {
     border-radius: 50% 50% 45% 55% / 70% 60% 40% 30%;
 }
 
-.lettuce {
+.css-style .lettuce {
     height: 30px;
     background: linear-gradient(180deg, #8ce043 0%, #92f664 70%, #367c14 100%);
 }
 
-.onion,
-.tomato,
-.cheese {
+.css-style .onion,
+.css-style .tomato,
+.css-style .cheese {
     height: 20px;
 }
 
-.onion {
+.css-style .onion {
     background: linear-gradient(180deg, #979692 0%, #eed8fa 70%, #bcbab4 100%);
 }
 
-.tomato {
+.css-style .tomato {
     background: linear-gradient(180deg, #ff3500 0%, #ff8282 70%, #bc0000 100%);
 }
 
-.cheese,
-.magical-sauce,
-.mustard,
-.ketchup {
+.css-style .cheese,
+.css-style .magical-sauce,
+.css-style .mustard,
+.css-style .ketchup {
     border-radius: 10px;
 }
 
-.cheese {
+.css-style .cheese {
     background: linear-gradient(180deg, #fffc7b 0%, #faec53 70%, #ffdc5f 100%);
 }
 
-.magical-sauce,
-.mustard,
-.ketchup {
+.css-style .magical-sauce,
+.css-style .mustard,
+.css-style .ketchup {
     height: 10px;
 }
 
-.magical-sauce {
+.css-style .magical-sauce {
     background: linear-gradient(180deg, #781900 0%, #813b3b 70%, #bc0000 100%);
 }
 
-.mustard {
+.css-style .mustard {
     background: linear-gradient(180deg, #ffe27a 0%, #f2b90f 70%, #d99a00 100%);
 }
 
-.ketchup {
+.css-style .ketchup {
     background: linear-gradient(180deg, #ff3600 0%, #e02000 70%, #bc0000 100%);
 }
 
@@ -311,25 +447,25 @@ legend {
 
 @media (prefers-reduced-motion: no-preference) {
     .layer {
-        animation: drop 0.25s ease-out;
+        animation: drop 0.35s cubic-bezier(0.3, 1.5, 0.6, 1);
     }
 
-    #burger.built .layer {
-        animation: build 0.4s ease-out;
+    #sandwich.built .layer {
+        animation: build 0.5s cubic-bezier(0.3, 1.4, 0.6, 1);
     }
 }
 
 @keyframes drop {
     from {
         opacity: 0;
-        transform: translateY(-12px);
+        transform: translateY(-24px);
     }
 }
 
 @keyframes build {
     from {
         opacity: 0;
-        transform: translateY(-30px);
+        transform: translateY(-40px);
     }
 }
 

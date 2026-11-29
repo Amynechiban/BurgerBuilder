@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 46">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9e24c"/><stop offset="1" stop-color="#62b82a"/></linearGradient>
+  </defs>
+  <path d="M10 4Q220 -1 430 4Q436 6 436 12L436 26C434.3 49.8 404.4 49.8 402.8 26C401.1 49.7 371.2 49.7 369.5 26C367.9 45.3 338.0 45.3 336.3 26C334.6 45.4 304.7 45.4 303.1 26C301.4 49.2 271.5 49.2 269.8 26C268.2 48.7 238.3 48.7 236.6 26C235.0 48.3 205.0 48.3 203.4 26C201.7 46.5 171.8 46.5 170.2 26C168.5 48.0 138.6 48.0 136.9 26C135.3 48.0 105.4 48.0 103.7 26C102.0 47.9 72.1 47.9 70.5 26C68.8 45.8 38.9 45.8 37.2 26C35.6 47.2 5.7 47.2 4.0 26L4 12Q4 6 10 4Z" fill="#3f8f1c" stroke="#2b6b10" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M10 4Q220 -1 430 4Q436 6 436 12L436 24C433.8 41.1 395.0 41.1 392.8 24C390.6 41.7 351.8 41.7 349.6 24C347.4 42.0 308.6 42.0 306.4 24C304.2 42.7 265.4 42.7 263.2 24C261.0 41.7 222.2 41.7 220.0 24C217.8 42.6 179.0 42.6 176.8 24C174.6 38.1 135.8 38.1 133.6 24C131.4 40.3 92.6 40.3 90.4 24C88.2 42.7 49.4 42.7 47.2 24C45.0 41.2 6.2 41.2 4.0 24L4 12Q4 6 10 4Z" fill="url(#g)" stroke="#4c9a1f" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M34 10Q38 20 32 33" fill="none" stroke="#d3f59a" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+  <path d="M77 10Q81 20 75 33" fill="none" stroke="#d3f59a" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+  <path d="M120 10Q124 20 118 33" fill="none" stroke="#d3f59a" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+  <path d="M163 10Q167 20 161 33" fill="none" stroke="#d3f59a" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+  <path d="M206 10Q210 20 204 33" fill="none" stroke="#d3f59a" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+  <path d="M249 10Q253 20 247 33" fill="none" stroke="#d3f59a" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+  <path d="M292 10Q296 20 290 33" fill="none" stroke="#d3f59a" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+  <path d="M335 10Q339 20 333 33" fill="none" stroke="#d3f59a" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+  <path d="M378 10Q382 20 376 33" fill="none" stroke="#d3f59a" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"/>
+</svg>
