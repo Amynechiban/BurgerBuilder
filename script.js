@@ -5,7 +5,6 @@ const quantityInput = document.getElementById('quantity');
 const totalOutput = document.getElementById('total');
 const styleButton = document.getElementById('style-btn');
 
-// Each option's id matches the class of its layer in the preview.
 const options = form.querySelectorAll('.option input');
 
 function updateSandwich() {
@@ -22,7 +21,6 @@ function updateTotal() {
             price += Number(option.value);
         }
     }
-    // An empty or invalid quantity counts as 1.
     const quantity = Math.max(1, Math.floor(Number(quantityInput.value)));
     totalOutput.textContent = price * quantity;
 }
@@ -37,29 +35,12 @@ function setCssStyle(useCss) {
     styleButton.textContent = useCss ? 'Switch to illustrated preview' : 'Switch to CSS preview';
 }
 
-// Remember the chosen preview style. Storage can be blocked, so failing is fine.
-function loadCssStyle() {
-    try {
-        return localStorage.getItem('previewStyle') === 'css';
-    } catch {
-        return false;
-    }
-}
-
-function saveCssStyle(useCss) {
-    try {
-        localStorage.setItem('previewStyle', useCss ? 'css' : 'illustrated');
-    } catch {
-        // The choice just won't survive a reload.
-    }
-}
 
 form.addEventListener('input', update);
 
 styleButton.addEventListener('click', function () {
     const useCss = !preview.classList.contains('css-style');
     setCssStyle(useCss);
-    saveCssStyle(useCss);
 });
 
 form.addEventListener('submit', function (event) {
@@ -76,5 +57,4 @@ form.addEventListener('submit', function (event) {
 
 // Browsers can restore form values on reload or back, so sync with them.
 window.addEventListener('pageshow', update);
-setCssStyle(loadCssStyle());
 update();
