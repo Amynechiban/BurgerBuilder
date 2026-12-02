@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Checkout</title>
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a class="logo" href="builder.html">
+        <img src="assets/logo.png" alt="Ahmed's Sandwiches" width="880" height="290">
+    </a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="builder.html">Order</a>
+    </nav>
+</header>
+<section id="summary">
+    <h1>Your order</h1>
+    <ul id="items"></ul>
+    <p>Quantity: <span id="qty"></span></p>
+    <p class="total">Total: <strong><span id="total"></span> MAD</strong></p>
+</section>
+<form id="checkout-form" >
+    <label for="name">Name</label>
+    <input id="name" required>
+    <label for="phone">Phone</label>
+    <input id="phone" type="tel" required>
+    <label for="address">Address</label>
+    <textarea id="address" required></textarea>
+    <button type="submit">Place order</button>
+</form>
+<p class="empty hidden">"Your order is empty"</p>
+
+<p id="thanks" class="hidden">Thanks! Your order has been received.</p>
+<footer>
+    <p>© 2026 Ahmed's Sandwiches</p>
+</footer>
+<script src="menu.js"></script>
+<script src="checkout.js"></script>
+</body>
+</html>

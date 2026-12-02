@@ -18,7 +18,7 @@ function updateTotal() {
     let price = 0;
     for (const option of options) {
         if (option.checked) {
-            price += Number(option.value);
+            price += MENU[option.value].price;
         }
     }
     const quantity = Math.max(1, Math.floor(Number(quantityInput.value)));
@@ -43,18 +43,6 @@ styleButton.addEventListener('click', function () {
     setCssStyle(useCss);
 });
 
-form.addEventListener('submit', function (event) {
-    // Stay on the page so the selection isn't lost.
-    event.preventDefault();
 
-    // Restart the stacking animation.
-    sandwich.classList.remove('built');
-    void sandwich.offsetWidth;
-    sandwich.classList.add('built');
-
-    preview.scrollIntoView({ block: 'nearest' });
-});
-
-// Browsers can restore form values on reload or back, so sync with them.
 window.addEventListener('pageshow', update);
 update();
