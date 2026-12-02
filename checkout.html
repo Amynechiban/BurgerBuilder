@@ -18,24 +18,37 @@
         <a href="builder.html">Order</a>
     </nav>
 </header>
-<section id="summary">
-    <h1>Your order</h1>
-    <ul id="items"></ul>
-    <p>Quantity: <span id="qty"></span></p>
-    <p class="total">Total: <strong><span id="total"></span> MAD</strong></p>
-</section>
-<form id="checkout-form" >
-    <label for="name">Name</label>
-    <input id="name" required>
-    <label for="phone">Phone</label>
-    <input id="phone" type="tel" required>
-    <label for="address">Address</label>
-    <textarea id="address" required></textarea>
-    <button type="submit">Place order</button>
-</form>
-<p class="empty hidden">"Your order is empty"</p>
+<main class="checkout">
+    <section id="summary" class="card">
+        <h1>Your order</h1>
+        <ul id="items"></ul>
+        <p>Quantity: <span id="qty"></span></p>
+        <p class="total">Total: <strong><span id="total"></span> MAD</strong></p>
+    </section>
 
-<p id="thanks" class="hidden">Thanks! Your order has been received.</p>
+    <form id="checkout-form" class="card">
+        <h2>Your details</h2>
+        <label for="name">Name</label>
+        <input id="name" required>
+        <label for="phone">Phone</label>
+        <input id="phone" type="tel" required>
+        <label for="address">Address</label>
+        <textarea id="address" rows="3" required></textarea>
+        <button type="submit">Place order</button>
+    </form>
+
+    <section class="empty card hidden">
+        <h1>Your order is empty</h1>
+        <p>Pick a sandwich first.</p>
+        <a class="cta" href="builder.html">Build a sandwich</a>
+    </section>
+
+    <section id="thanks" class="card hidden">
+        <h2>Thanks!</h2>
+        <p>Your order has been received.</p>
+        <a class="cta" href="index.html">Back to home</a>
+    </section>
+</main>
 <footer>
     <p>© 2026 Ahmed's Sandwiches</p>
 </footer>

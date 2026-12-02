@@ -508,3 +508,73 @@ footer p {
         position: static;
     }
 }
+/* ===== Checkout page ===== */
+.card {
+    padding: 24px;
+    background-color: white;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+}
+
+.checkout > .card {
+    flex: 1;
+}
+
+/* Order list: no bullets, a line between items */
+#items {
+    margin: 0 0 16px;
+    padding: 0;
+    list-style: none;
+}
+
+#items li {
+    padding: 8px 0;
+    border-bottom: 1px dashed var(--border);
+}
+
+.checkout .total {
+    padding-top: 12px;
+    border-top: 2px solid var(--brown);
+}
+
+#checkout-form label {
+    display: block;
+    margin: 12px 0 4px;
+    font-weight: 600;
+}
+
+#checkout-form input,
+#checkout-form textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    font: inherit;
+    border: 1px solid #a08872;
+    border-radius: 10px;
+}
+
+#checkout-form button,
+.cta {
+    display: inline-block;
+    padding: 11px 22px;
+    font: inherit;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+    background-color: var(--orange-dark);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#checkout-form button:hover,
+.cta:hover {
+    background-color: #9a3412;
+}
+
+#checkout-form button {
+    margin-top: 20px;
+}
+
+
