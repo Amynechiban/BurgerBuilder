@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3621c1bd-ecf3-4e9c-bc67-981e410b7623" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/builder.html" beforeDir="false" afterPath="$PROJECT_DIR$/builder.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/menu.js" beforeDir="false" afterPath="$PROJECT_DIR$/menu.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/style.css" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="CSS File" />
+        <option value="HTML File" />
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.1261951211575982" />
+      <entry key="MS500" value="2.0079487628049675" />
+      <entry key="S2" value="2.9866469193764447" />
+      <entry key="S5" value="3.5269308346998884" />
+      <entry key="S10" value="4.1050387668852455" />
+      <entry key="S30" value="6.421640273748692" />
+      <entry key="S60" value="8.369547507459096" />
+      <entry key="M2" value="10.587308991556338" />
+      <entry key="M5" value="16.706151968136542" />
+      <entry key="M10" value="26.325422845075305" />
+      <entry key="M15" value="37.325593152070105" />
+      <entry key="M30" value="75.63128802169709" />
+      <entry key="H1" value="155.4382809842349" />
+      <entry key="H2" value="294.05010518229864" />
+      <entry key="H4" value="470.1637621548045" />
+      <entry key="D1" value="782.6533012352696" />
+      <entry key="W1" value="865.0992232784389" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="7.669240787929062E-124" />
+      <entry key="MS500" value="2.3820478139770084E-25" />
+      <entry key="S2" value="6.986185006519209E-7" />
+      <entry key="S5" value="0.0034765072618331452" />
+      <entry key="S10" value="0.06397165983620695" />
+      <entry key="S30" value="0.5648329748317892" />
+      <entry key="S60" value="1.0958474606558735" />
+      <entry key="M2" value="1.819514772898835" />
+      <entry key="M5" value="3.5376131367537558" />
+      <entry key="M10" value="6.486426777882058" />
+      <entry key="M15" value="10.620036021748879" />
+      <entry key="M30" value="25.902680674686767" />
+      <entry key="H1" value="58.61455231981218" />
+      <entry key="H2" value="114.90670758634124" />
+      <entry key="H4" value="183.16564921034325" />
+      <entry key="D1" value="297.56469339068775" />
+      <entry key="W1" value="326.7582281115851" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9397706109640362" />
+      <entry key="MS500" value="1.9361178501032288" />
+      <entry key="S2" value="2.960544751280442" />
+      <entry key="S5" value="3.5170939066788565" />
+      <entry key="S10" value="4.148081732105811" />
+      <entry key="S30" value="6.9341057096651255" />
+      <entry key="S60" value="9.413811037108403" />
+      <entry key="M2" value="12.364296856364966" />
+      <entry key="M5" value="20.21122554146307" />
+      <entry key="M10" value="32.78221282327025" />
+      <entry key="M15" value="47.91395004261553" />
+      <entry key="M30" value="101.49607893963618" />
+      <entry key="H1" value="214.00954714614858" />
+      <entry key="H2" value="408.91310781106887" />
+      <entry key="H4" value="653.2934853719888" />
+      <entry key="D1" value="1080.2079152848871" />
+      <entry key="W1" value="1191.855859421941" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MHoM6ZzIkf3uV1vEVEdVN0nJJb" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;JavaScript Debug.index.html.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Node.js.index.js.executor&quot;: &quot;Run&quot;,
+    &quot;Node.js.script.js.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/LENOVO/WebstormProjects/BurgerBuilder/assets&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\LENOVO\WebstormProjects\BurgerBuilder\assets" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.202" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3621c1bd-ecf3-4e9c-bc67-981e410b7623" name="Changes" comment="" />
+      <created>1795016802245</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795016802245</updated>
+      <workItem from="1795016803242" duration="5278000" />
+      <workItem from="1795079539289" duration="1937000" />
+      <workItem from="1795084591071" duration="13000" />
+      <workItem from="1795266550548" duration="120000" />
+      <workItem from="1795266711202" duration="2452000" />
+      <workItem from="1795269739601" duration="9318000" />
+      <workItem from="1795360501554" duration="1812000" />
+      <workItem from="1795431074472" duration="297000" />
+      <workItem from="1795615558715" duration="400000" />
+      <workItem from="1795684101839" duration="3402000" />
+      <workItem from="1795954329207" duration="1619000" />
+      <workItem from="1795975412851" duration="791000" />
+      <workItem from="1796233500143" duration="5106000" />
+      <workItem from="1796288807524" duration="2406000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="master" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

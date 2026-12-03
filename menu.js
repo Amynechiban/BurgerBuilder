@@ -20,8 +20,8 @@ const COMBOS = [
 ];
 
 function priceOf(bread, meat, extras){
-    let total = MENU[meat].price + MENU[bread].price;
-    for(const extra in extras){
+    let total = MENU[bread].price + MENU[meat].price;
+    for(const extra of extras){
         total += MENU[extra].price;
     }
     return total;
