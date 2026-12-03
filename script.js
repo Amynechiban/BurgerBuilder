@@ -7,6 +7,16 @@ const styleButton = document.getElementById('style-btn');
 
 const options = form.querySelectorAll('.option input');
 
+const params = new URLSearchParams(location.search);
+if (location.search) {
+    for (const option of options) {
+        option.checked = params.getAll(option.name).includes(option.value);
+    }
+    if (params.has('quantity')) {
+        quantityInput.value = params.get('quantity');
+    }
+}
+
 function updateSandwich() {
     for (const option of options) {
         const layer = sandwich.querySelector(`.${option.id}`);

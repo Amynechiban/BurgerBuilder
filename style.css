@@ -80,7 +80,8 @@ h2 {
 .card,
 fieldset,
 #preview,
-.hero {
+.hero,
+.combo-grid section {
     background-color: white;
     border: 1px solid #ecd9c3;
     border-radius: 16px;
@@ -93,7 +94,8 @@ fieldset,
 
 .cta,
 #btn,
-#checkout-form button {
+#checkout-form button,
+.combo-grid button {
     display: inline-block;
     padding: 11px 22px;
     font-weight: bold;
@@ -107,11 +109,12 @@ fieldset,
 
 .cta:hover,
 #btn:hover,
-#checkout-form button:hover {
+#checkout-form button:hover,
+.combo-grid button:hover {
     background-color: #9a3412;
 }
 
-.outline-link,
+.combo-grid button:last-child,
 #style-btn {
     display: inline-block;
     padding: 8px 16px;
@@ -124,7 +127,7 @@ fieldset,
     cursor: pointer;
 }
 
-.outline-link:hover,
+.combo-grid button:last-child:hover,
 #style-btn:hover {
     color: white;
     background-color: #c2410c;
@@ -433,37 +436,28 @@ legend {
     gap: 20px;
 }
 
-.combo-card {
+.combo-grid section {
     display: flex;
     flex-direction: column;
     gap: 12px;
+    padding: 24px;
 }
 
-.combo-card:hover {
+.combo-grid section:hover {
     border-color: #c2410c;
 }
 
-.combo-card h3,
-.combo-card p {
+.combo-grid h1 {
     margin: 0;
-}
-
-.combo-card h3 {
     font-size: 22px;
 }
 
-.combo-card .price {
+.combo-grid p {
+    margin: 0;
+    margin-top: auto;
     font-size: 22px;
     font-weight: bold;
     color: #c2410c;
-}
-
-.combo-card .links {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 10px;
-    margin-top: auto;
 }
 
 footer {
